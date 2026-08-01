@@ -1,48 +1,50 @@
-# 👋 Hi, I'm Yash Chandak
-
-**Full-Stack Developer** | 🚀 Real-Time Systems | 🧠 LLM & Automation | 🎨 3D Interfaces
-
-I'm a full-stack developer passionate about building high-performance, scalable web applications using **Django**, **Celery**, **Kafka**, **Redis**, and **Elasticsearch** on the backend — paired with **Next.js**, **React**, and **React Three Fiber** on the frontend. I also explore automation, real-time tracking systems, and immersive 3D user interfaces using **Blender** and **Three.js**.
-
+# Hi, I'm Yash Chandak
+ 
+**Backend Engineer** | 🐍 Python & Django | ⚡ Distributed Systems | 🧠 AI-Driven Applications
+ 
+I'm a backend engineer focused on building high-performance, scalable systems using **Django**, **Celery**, **Kafka**, **Redis**, and **Elasticsearch**. I've shipped production platforms serving 1M+ daily active users across fintech, healthcare, media, and e-commerce. I also work across the stack with **Next.js** and **React** when a project needs it, and I'm growing my focus on AI-driven applications and automation.
+ 
 ---
-
+ 
 ## 🔧 Tech Stack
-
-**Backend**:  
-`Python` | `Django` | `Django REST Framework` | `Celery` | `Redis` | `Kafka` | `RabbitMQ` | `Elasticsearch`
-
-**Frontend**:  
-`Next.js` | `React.js` | `Tailwind CSS` | `React Three Fiber` | `Spline`
-
-**DevOps & Tools**:  
-`Docker` | `GitHub Actions` | `Zookeeper` | `CI/CD` | `Web Scraping` | `LLM Integration` | `Salesforce Integration`
-
-**3D & Animation**:  
-`Blender` | `Three.js` | `Spline`
-
+ 
+**Backend & Distributed Systems:**
+`Python` | `Django` | `Django REST Framework` | `Celery` | `Kafka` | `RabbitMQ` | `Redis` | `Elasticsearch`
+ 
+**Cloud & DevOps:**
+`AWS (EC2, RDS, S3, SQS)` | `Docker` | `Kubernetes` | `Jenkins CI/CD` | `Nginx` | `Linux`
+ 
+**Frontend (working knowledge):**
+`Next.js` | `React.js` | `Tailwind CSS`
+ 
+**Other:**
+`LLM Integration` | `Web Scraping & Automation` | `Salesforce Integration`
+ 
 ---
-
+ 
 ## 🚀 Featured Projects
-
-- 🔄 [**PizzaDelivery**](https://github.com/yashchandak101/PizzaDelivery): Real-time delivery tracking using Django, Celery, Kafka, Redis & Google Maps API  
-- 💳 [**ExpenseTracker**](https://github.com/yashchandak101/ExpenseTracker): Track your expenses with authentication and secure flows  
-- 🛒 [**Ecommerce Platform**](https://github.com/yashchandak101/Ecommerce): Full-fledged online shopping experience  
-- 🔍 [**DjangoElasticsearch**](https://github.com/yashchandak101/DjangoElasticsearch): Realtime search powered by Elasticsearch  
-- 🧠 [**Celery Image Scraper**](https://github.com/yashchandak101/Celery-ImageScraper): Async image scraping with Celery  
-- 📈 [**Excel Automation with RabbitMQ**](https://github.com/yashchandak101/excelAutomation-RabbitMQ): Automated data processing with task queues  
-- 🌐 [**Portfolio**](https://github.com/yashchandak101/portfolio): Built with Next.js and animated with Spline
-
+ 
+- 🔄 [**PizzaDelivery**](https://github.com/yashchandak101/PizzaDelivery) — Real-time delivery tracking system built with Django, Celery, Kafka, Redis & Google Maps API
+- 🔍 [**Ecommerce Platform**](https://github.com/yashchandak101/Ecommerce) — Full-featured e-commerce backend with Elasticsearch-powered search, real-time order tracking, and admin dashboards
+- 🧠 [**Celery Image Scraper**](https://github.com/yashchandak101/Celery-ImageScraper) — Asynchronous image scraping pipeline using Celery
+- 📈 [**Excel Automation with RabbitMQ**](https://github.com/yashchandak101/excelAutomation-RabbitMQ) — Automated data processing and reporting with task queues
+- 🌐 [**Portfolio**](https://portfolio-yashchandak101s-projects.vercel.app/) — Personal portfolio built with Next.js
 ---
-
+ 
+## 💼 Professional Highlights
+ 
+- Engineered backend services for production platforms serving **1M+ daily active users** across fintech, healthcare, media, agri-tech, and e-commerce domains
+- Designed 30+ RESTful APIs using DRF, cutting frontend integration bugs by ~35%
+- Built async task pipelines (Celery + Redis) processing 10K+ jobs/day, reducing latency by 40%
+- Sole engineer on a full-stack AI-driven platform — architecture to production — handling 100+ automated content feeds daily
+---
+ 
 ## 📫 Connect With Me
-
-- 🌐 [Portfolio Website](https://portfolio-yashchandak101s-projects.vercel.app/)
+ 
 - 💼 [LinkedIn](https://linkedin.com/in/yashchandak101)
-- 💻 [GitHub](https://github.com/yashchandak101)
-- 📌 [Resume](https://github.com/user-attachments/files/25081378/Yash_Chandak_Backend_Engineer.pdf)
 - 📧 Email: chandak.yash101@gmail.com
-
-
+- 🌐 [Portfolio](https://portfolio-yashchandak101s-projects.vercel.app/)
 ---
-
-⭐️ *Looking to collaborate on exciting projects or backend-heavy systems? Feel free to connect!*
+ 
+⭐️ *Open to backend engineering opportunities — always happy to connect and talk distributed systems, scalable architecture, or Django internals.*
+ 
