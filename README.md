@@ -1,234 +1,92 @@
-# [🌐 Truenchor](https://truenchor.com) - Your Idea. Built to Ship
-
-# Yash Chandak | Full-Stack Engineer · Backend · Cloud · DevOps
-
-**I build production-ready software for founders, businesses, and teams.**
-
-I work primarily with **Python, Django, Django REST Framework, PostgreSQL, AWS, Docker, and distributed systems** — and I also handle the infrastructure, deployment, automation, and integrations needed to take a product from development to production.
-
-**Have an idea? Let's build it.**
-
-[🌐 Truenchor](https://truenchor.com) · [💼 LinkedIn](https://linkedin.com/in/yashchandak101) · [📧 Email](mailto:chandak.yash101@gmail.com)
-
+<h1 align="center">Hi, I'm Yash Chandak 👋</h1>
+<h3 align="center">Backend Engineer — Python · Django · DRF · Distributed Systems</h3>
+ 
+<p align="center">
+  Building high-throughput backend systems for platforms serving <b>1M+ daily active users</b> —
+  from API design to production deployment.
+</p>
+<p align="center">
+  <a href="https://truenchor.com"><img src="https://img.shields.io/badge/Portfolio-truenchor.com-000?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/yashchandak101"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:chandak.yash101@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+</p>
 ---
-
-## 🚀 What I Do
-
-I help turn business ideas and requirements into **working, production-ready software**.
-
-### For Founders
-
-If you're a **non-technical founder**, you don't need to figure out the technology yourself.
-
-I can help with:
-
-* Turning an idea into a technical plan
-* MVP development
-* SaaS and web application development
-* Backend architecture
-* APIs and third-party integrations
-* Databases and data workflows
-* Authentication and role-based access
-* Payments and business workflows
-* Deployment and cloud infrastructure
-* Performance, reliability, and scaling
-
-### For Technical Founders & Teams
-
-I can also work as a backend/product engineer alongside an existing technical team:
-
-* Django / DRF backend development
-* REST API design
-* PostgreSQL and database design
-* Distributed and asynchronous systems
-* Celery, Redis, Kafka & RabbitMQ
-* Elasticsearch
-* Docker & AWS
-* CI/CD
-* System design and backend architecture
-* Production debugging and optimization
-
+ 
+### 🔭 What I do
+ 
+I design and ship **backend systems** — REST APIs, async task pipelines, and cloud infrastructure —
+for fintech, healthcare, media, and e-commerce products. Currently the **sole backend engineer**
+for a Canadian startup, owning everything from architecture to AWS deployment.
+ 
+- 🏗️ Designed 30+ production REST APIs (Django REST Framework) with OpenAPI specs
+- ⚡ Built async pipelines (Celery, Kafka, RabbitMQ) processing 10K+ jobs/day
+- ☁️ Deployed & operate services on AWS (EC2, RDS, IAM, VPC, CloudWatch)
+- 📉 Cut deployment time from 45 min → under 8 min with Docker + CI/CD
+- 🔍 Self-taught across Kubernetes, Terraform/Ansible, and observability (Prometheus, Grafana, ELK)
 ---
-
-## 🧑‍💻 About Me
-
-I'm a backend-focused engineer with **2.5+ years of professional experience** building applications with Python, Django, and DRF.
-
-My professional and freelance work has included projects across **fintech, healthcare, media, agri-tech, and e-commerce**. I've worked on APIs, background processing, databases, automation, cloud deployments, integrations, and production systems.
-
-I also run **Truenchor**, where I work directly on software projects from architecture and development through deployment and production maintenance.
-
-My approach is simple:
-
-> **Understand the business → design the system → build the product → ship it → keep improving it.**
-
+ 
+### 🧰 Tech Stack
+ 
+**Backend**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+ 
+**Data & Messaging**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=flat-square&logo=apachecassandra&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+ 
+**Cloud & DevOps**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+ 
+**Observability**
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![ELK](https://img.shields.io/badge/ELK_Stack-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+ 
 ---
-
-## 🛠️ Tech Stack
-
-### Backend - **Python · Django · Django REST Framework · REST APIs · PostgreSQL · Linux**
-
-### Distributed Systems & Async Processing - **Celery · Celery Beat · Redis · Apache Kafka · RabbitMQ · Django Channels · WebSockets**
-
-### Search & Data - **PostgreSQL · Cassandra · MongoDB · Redis · Elasticsearch**
-
-### Cloud & DevOps - **Docker · Docker Compose · Kubernetes · Helm · Jenkins · GitHub Actions · Terraform · Ansible · ArgoCD**
-
-### Cloud - **AWS · EC2 · RDS · S3 · IAM · VPC · Route 53 · CloudWatch**
-
-### Observability - **Prometheus · Grafana · ELK Stack · Loki · OpenTelemetry**
-
-### Frontend - **React.js · Next.js · JavaScript**
-
+ 
+### 🚀 Featured Work
+ 
+| Project | What it does | Stack |
+|---|---|---|
+| 🍕 **[PizzaDelivery](https://github.com/yashchandak101/PizzaDelivery)** | Real-time food delivery tracking with live location updates | Django, Celery, Kafka, Redis, Cassandra, Google Maps API |
+| 🛒 **[Ecommerce Platform](https://github.com/yashchandak101/Ecommerce)** | Full e-commerce backend — product search, cart, checkout, order tracking | Django, DRF, Elasticsearch, Celery, Kafka, Redis |
+| 🔍 **[DjangoElasticsearch](https://github.com/yashchandak101/DjangoElasticsearch)** | Real-time full-text search integrated into Django | Django, PostgreSQL, Elasticsearch |
+| ⚖️ **LegalizeAI** *(in progress)* | AI-driven legal-tech platform — GST/tax & labour law compliance, contract management | Django, DRF, LLM integration |
+ 
+**Shipped in production (client work):**
+Sole backend engineer on [Bloorian.com](https://bloorian.com), medbary.ca, and enygma.ca — AI-driven news
+and medical tourism platforms handling 100+ automated content feeds/day, Elasticsearch search, and
+RBAC editorial workflows.
+ 
 ---
-
-# 🔨 Selected Work
-
-## 📰 Bloorian
-
-**AI-driven news and content platform**
-
-Built and shipped as an independent engineer, working across architecture, backend development, frontend integration, infrastructure, and production deployment.
-
-**Stack:** Django · DRF · Next.js · Celery · RabbitMQ · Docker · AWS · Elasticsearch
-
-### Highlights
-
-* Automated ingestion from **100+ content feeds**
-* Background content-processing pipelines
-* Elasticsearch-powered search
-* RBAC-based editorial workflows
-* Django REST APIs
-* Production deployment and maintenance
-
+ 
+### 💼 Experience Snapshot
+ 
+**Codesis Technologies** — Django Backend Developer Intern *(Dec 2023 – Dec 2024)*
+Backend team serving 1M+ DAU across fintech, healthcare, and media platforms.
+ 
+**Freelance Backend Engineer** — [truenchor.com](https://truenchor.com) *(Dec 2024 – Present)*
+Contract engineer for multiple clients — inventory systems, automated reporting pipelines,
+and a production platform built solo from architecture to deployment.
+ 
 ---
-
-## 🏥 Medbary
-
-**Medical tourism platform**
-
-Developed as part of my work with Enygma, contributing across the application stack and production environment.
-
-**Stack:** Django · DRF · Next.js · AWS · Docker
-
----
-
-## 📦 Inventory Management System
-
-**Business management system for Mamleshwar AgroFuel**
-
-Built a Django application to manage operational workflows including:
-
-* Inventory and stock tracking
-* Moisture tracking
-* Tender-related workflows
-* Reporting
-* Operational data management
-
-The goal was to replace fragmented manual processes with a centralized application.
-
----
-
-## 📊 Business Automation
-
-**Automation & reporting systems for Admark Communications**
-
-Built Python automation workflows for:
-
-* Order management
-* Inventory tracking
-* Excel processing
-* Automated reporting
-* PowerPoint report generation
-
-**Stack:** Python · Pandas · python-pptx · Celery · Redis
-
----
-
-# ⚡ Engineering Projects
-
-## 🚚 Real-Time Delivery Tracking
-
-[View on GitHub](https://github.com/yashchandak101/PizzaDelivery)
-
-A Django-based food delivery platform with real-time order and location tracking.
-
-**Technologies:**
-
-`Django` `Celery` `Kafka` `Redis` `Cassandra` `Google Maps API`
-
----
-
-## 🛒 E-Commerce Platform
-
-[View on GitHub](https://github.com/yashchandak101/Ecommerce)
-
-E-commerce platform featuring:
-
-* Product search with Elasticsearch
-* Cart and checkout
-* Admin dashboards
-* Real-time order tracking
-
-**Technologies:**
-
-`Django` `Celery` `Redis` `Kafka` `Elasticsearch`
-
----
-
-## ⚖️ LegalizeAI — In Progress
-
-An AI-driven legal-tech platform focused on:
-
-* GST and tax compliance
-* Labour-law compliance
-* AI contract management
-* Legal notices
-* Business registration
-* IP and trademark workflows
-
----
-
-# 🧠 What I'm Currently Exploring
-
-I'm expanding my backend experience into deeper **cloud-native and infrastructure engineering**.
-
-Currently working with:
-
-* Kubernetes
-* Terraform
-* Ansible
-* GitOps
-* CI/CD
-* Prometheus & Grafana
-* ELK / Loki
-* OpenTelemetry
-* Distributed systems
-* System design
-* SRE principles
-
-The goal isn't simply to learn tools.
-
-It's to understand how to **design, deploy, observe, and operate reliable production systems.**
-
----
-
-# 🤝 Looking to Build Something?
-
-If you're a founder with an idea, an existing business looking to automate a process, or a technical team that needs backend/product engineering help, feel free to reach out.
-
-### Tell me what you're building.
-
-**[🌐 Start a conversation →](https://truenchor.com)**
-
-**[💼 Connect on LinkedIn →](https://linkedin.com/in/yashchandak101)**
-
-**[📧 Email me →](mailto:chandak.yash101@gmail.com)**
-
----
-
-### Truenchor
-
-**From idea to production.**
-
-Product engineering, backend systems, automation, and cloud infrastructure for founders and businesses.
+ 
+### 📫 Let's Connect
+ 
+<p align="left">
+  <a href="https://linkedin.com/in/yashchandak101"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://truenchor.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:chandak.yash101@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+<p align="center"><i>Open to backend engineering roles — Python/Django/distributed systems. Let's talk.</i></p>
