@@ -61,7 +61,8 @@ for a Canadian startup, owning everything from architecture to AWS deployment.
 |---|---|---|
 | 🍕 **[PizzaDelivery](https://github.com/yashchandak101/PizzaDelivery)** | Real-time food delivery tracking with live location updates | Django, Celery, Kafka, Redis, Cassandra, Google Maps API |
 | 🛒 **[Ecommerce Platform](https://github.com/yashchandak101/Ecommerce)** | Full e-commerce backend — product search, cart, checkout, order tracking | Django, DRF, Elasticsearch, Celery, Kafka, Redis |
-| 🔍 **[DjangoElasticsearch](https://github.com/yashchandak101/DjangoElasticsearch)** | Real-time full-text search integrated into Django | Django, PostgreSQL, Elasticsearch |
+| 🧰 **[Artikate Asset Check-Out API](https://github.com/yashchandak101/artikate)** | Equipment check-out REST API with hourly overdue-checkout flagging (Celery Beat), JWT auth, rate limiting and OpenAPI docs | Django, DRF, PostgreSQL, Celery Beat, Docker, GitHub Actions |
+| 🔔 **[GitHub Webhook Service](https://github.com/yashchandak101/webhook-repo)** | Receives and verifies GitHub webhooks (push/PR/merge), stores events for a live dashboard | Flask, MongoDB, Gunicorn, Docker |
 | ⚖️ **[Legalize](https://github.com/yashchandak101/Legalize-Backend)** | Legal-services platform connecting clients and lawyers — cases, appointments, documents, Stripe payments, AI case analysis ([frontend](https://github.com/yashchandak101/Legalize-Frontend)) | Flask, PostgreSQL, Celery, Redis, Stripe, OpenAI/Anthropic |
  
 **Shipped in production (client work):**
