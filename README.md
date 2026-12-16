@@ -62,7 +62,7 @@ for a Canadian startup, owning everything from architecture to AWS deployment.
 | 🍕 **[PizzaDelivery](https://github.com/yashchandak101/PizzaDelivery)** | Real-time food delivery tracking with live location updates | Django, Celery, Kafka, Redis, Cassandra, Google Maps API |
 | 🛒 **[Ecommerce Platform](https://github.com/yashchandak101/Ecommerce)** | Full e-commerce backend — product search, cart, checkout, order tracking | Django, DRF, Elasticsearch, Celery, Kafka, Redis |
 | 🔍 **[DjangoElasticsearch](https://github.com/yashchandak101/DjangoElasticsearch)** | Real-time full-text search integrated into Django | Django, PostgreSQL, Elasticsearch |
-| ⚖️ **LegalizeAI** *(in progress)* | AI-driven legal-tech platform — GST/tax & labour law compliance, contract management | Django, DRF, LLM integration |
+| ⚖️ **[Legalize](https://github.com/yashchandak101/Legalize-Backend)** | Legal-services platform connecting clients and lawyers — cases, appointments, documents, Stripe payments, AI case analysis ([frontend](https://github.com/yashchandak101/Legalize-Frontend)) | Flask, PostgreSQL, Celery, Redis, Stripe, OpenAI/Anthropic |
  
 **Shipped in production (client work):**
 Sole backend engineer on [Bloorian.com](https://bloorian.com), medbary.ca, and enygma.ca — AI-driven news
