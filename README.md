@@ -60,7 +60,7 @@ for a Canadian startup, owning everything from architecture to AWS deployment.
  
 | Project | What it does | Stack |
 |---|---|---|
-| 🧰 **[Equipment Check-Out API](https://github.com/yashchandak101/artikate)** | Checks equipment in and out, with row-level locking so two people can't take the same item. JWT auth, rate limiting, an hourly overdue job and OpenAPI docs, with 26 tests run in CI | Django, DRF, PostgreSQL, Celery Beat, Docker, GitHub Actions |
+| 🧰 **[Equipment Check-Out API](https://github.com/yashchandak101/artikate)** | Lends out equipment with no double bookings, even when 20 people ask at once. Idempotent retries, signed webhooks through a transactional outbox, and check-outs that keep working when Redis hangs. [Load-tested](https://github.com/yashchandak101/artikate/blob/main/docs/load-test.md) with 2 million records | Django, DRF, PostgreSQL, Celery, Redis, Prometheus, Docker |
 | 🔔 **[GitHub Webhook Service](https://github.com/yashchandak101/webhook-repo)** | Receives and verifies GitHub webhooks (push/PR/merge), stores events for a live dashboard | Flask, MongoDB, Gunicorn, Docker |
 | ⚖️ **[Legalize](https://github.com/yashchandak101/Legalize-Backend)** | Legal-services platform connecting clients and lawyers — cases, appointments, documents, Stripe payments, AI case analysis ([frontend](https://github.com/yashchandak101/Legalize-Frontend)) | Flask, PostgreSQL, Celery, Redis, Stripe, OpenAI/Anthropic |
 | 🚚 **[Live Delivery Tracker](https://github.com/yashchandak101/Real-Time-Delivery-Location-Tracking-using-Google-Maps-Kafka)** | Streams simulated delivery locations through Kafka and follows the latest position on a Google Map | Django, Kafka, Google Maps API |
