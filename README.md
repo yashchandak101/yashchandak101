@@ -66,9 +66,9 @@ for a Canadian startup, owning everything from architecture to AWS deployment.
 | 🚚 **[Live Delivery Tracker](https://github.com/yashchandak101/Real-Time-Delivery-Location-Tracking-using-Google-Maps-Kafka)** | Streams simulated delivery locations through Kafka and follows the latest position on a Google Map | Django, Kafka, Google Maps API |
  
 **Shipped in production (client work):**
-Sole backend engineer on [Bloorian.com](https://bloorian.com), medbary.ca, and enygma.ca — AI-driven news
-and medical tourism platforms handling 100+ automated content feeds/day, Elasticsearch search, and
-RBAC editorial workflows.
+Sole backend engineer on [Bloorian.com](https://bloorian.com), medbary.ca, and enygma.ca. The Bloorian
+backend imports daily news with Celery, pulls live scores from 9 sports APIs, writes horoscopes with an
+LLM and provider fallback, and has RBAC editorial workflows.
  
 ---
  
