@@ -10,6 +10,7 @@
   <a href="https://linkedin.com/in/yashchandak101"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:chandak.yash101@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 </p>
+
 ---
  
 ### 🔭 What I do
@@ -19,7 +20,7 @@ for fintech, healthcare, media, and e-commerce products. Currently the **sole ba
 for a Canadian startup, owning everything from architecture to AWS deployment.
  
 - 🏗️ Designed 30+ production REST APIs (Django REST Framework) with OpenAPI specs
-- ⚡ Built async pipelines (Celery, Kafka, RabbitMQ) processing 10K+ jobs/day
+- ⚡ Built async pipelines (Celery, Redis, RabbitMQ) processing 10K+ jobs/day
 - ☁️ Deployed & operate services on AWS (EC2, RDS, IAM, VPC, CloudWatch)
 - 📉 Cut deployment time from 45 min → under 8 min with Docker + CI/CD
 - 🔍 Self-taught across Kubernetes, Terraform/Ansible, and observability (Prometheus, Grafana, ELK)
@@ -59,11 +60,10 @@ for a Canadian startup, owning everything from architecture to AWS deployment.
  
 | Project | What it does | Stack |
 |---|---|---|
-| 🍕 **[PizzaDelivery](https://github.com/yashchandak101/PizzaDelivery)** | Real-time food delivery tracking with live location updates | Django, Celery, Kafka, Redis, Cassandra, Google Maps API |
-| 🛒 **[Ecommerce Platform](https://github.com/yashchandak101/Ecommerce)** | Full e-commerce backend — product search, cart, checkout, order tracking | Django, DRF, Elasticsearch, Celery, Kafka, Redis |
-| 🧰 **[Artikate Asset Check-Out API](https://github.com/yashchandak101/artikate)** | Equipment check-out REST API with hourly overdue-checkout flagging (Celery Beat), JWT auth, rate limiting and OpenAPI docs | Django, DRF, PostgreSQL, Celery Beat, Docker, GitHub Actions |
+| 🧰 **[Equipment Check-Out API](https://github.com/yashchandak101/artikate)** | Checks equipment in and out, with row-level locking so two people can't take the same item. JWT auth, rate limiting, an hourly overdue job and OpenAPI docs, with 26 tests run in CI | Django, DRF, PostgreSQL, Celery Beat, Docker, GitHub Actions |
 | 🔔 **[GitHub Webhook Service](https://github.com/yashchandak101/webhook-repo)** | Receives and verifies GitHub webhooks (push/PR/merge), stores events for a live dashboard | Flask, MongoDB, Gunicorn, Docker |
 | ⚖️ **[Legalize](https://github.com/yashchandak101/Legalize-Backend)** | Legal-services platform connecting clients and lawyers — cases, appointments, documents, Stripe payments, AI case analysis ([frontend](https://github.com/yashchandak101/Legalize-Frontend)) | Flask, PostgreSQL, Celery, Redis, Stripe, OpenAI/Anthropic |
+| 🚚 **[Live Delivery Tracker](https://github.com/yashchandak101/Real-Time-Delivery-Location-Tracking-using-Google-Maps-Kafka)** | Streams simulated delivery locations through Kafka and follows the latest position on a Google Map | Django, Kafka, Google Maps API |
  
 **Shipped in production (client work):**
 Sole backend engineer on [Bloorian.com](https://bloorian.com), medbary.ca, and enygma.ca — AI-driven news
@@ -74,7 +74,7 @@ RBAC editorial workflows.
  
 ### 💼 Experience Snapshot
  
-**Codesis Technologies** — Django Backend Developer Intern *(Dec 2023 – Dec 2024)*
+**Codesis Technologies** — Django Backend Developer, joined as Intern *(Dec 2023 – Dec 2024)*
 Backend team serving 1M+ DAU across fintech, healthcare, and media platforms.
  
 **Freelance Backend Engineer** — [truenchor.com](https://truenchor.com) *(Dec 2024 – Present)*
